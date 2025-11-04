@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rock Paper Scissors</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Rock • Paper • Scissors</h1>
+    <h2 id="round-info">Round 1 of 5</h2>
+
+    <div class="choices">
+      <button class="choice" data-choice="rock">
+        <img src="assets/rock.png" alt="Rock" />
+      </button>
+      <button class="choice" data-choice="paper">
+        <img src="assets/paper.png" alt="Paper" />
+      </button>
+      <button class="choice" data-choice="scissors">
+        <img src="assets/scissors.png" alt="Scissors" />
+      </button>
+    </div>
+
+    <div class="showdown">
+      <div class="player">
+        <h3>You</h3>
+        <img id="user-image" src="" alt="" class="hidden" />
+      </div>
+      <div class="vs">VS</div>
+      <div class="computer">
+        <h3>Computer</h3>
+        <img id="computer-image" src="" alt="" class="hidden" />
+      </div>
+    </div>
+
+    <div class="results">
+      <h3 id="result-text">Make your move!</h3>
+      <p id="score">Score: You 0 - 0 Computer</p>
+    </div>
+
+    <button id="restart-btn" class="hidden">Play Again</button>
+  </div>
+
+  <!-- Sounds -->
+  <audio id="clickSound" src="sounds/click.wav"></audio>
+  <audio id="winSound" src="sounds/win.wav"></audio>
+  <audio id="loseSound" src="sounds/lose.wav"></audio>
+  <audio id="drawSound" src="sounds/draw.wav"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
